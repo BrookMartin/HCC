@@ -10,10 +10,10 @@ d
 d Author: Brook Martin
 d Support: https://github.com/BrookMartin/HCC/issues
 d
-d Distribution-Date: 20261201
+d Distribution-Date: 20261202
 d
 f hcc.ado
 f hcc.sthlp
-f hcc_v28_map.csv
-f hcc_v28_hier.csv
-f hcc_v28_labels.csv
+F hcc_v28_map.csv
+F hcc_v28_hier.csv
+F hcc_v28_labels.csv
