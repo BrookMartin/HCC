@@ -1,0 +1,5 @@
+v 3
+d HCC: CMS Hierarchical Condition Categories (V28) for Stata
+d Brook Martin
+d https://github.com/BrookMartin/HCC
+p hcc CMS-HCC condition flags, hierarchies, HCC count and grouped count from ICD-10-CM codes

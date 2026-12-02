@@ -1,0 +1,19 @@
+v 3
+d hcc. CMS Hierarchical Condition Categories (V28) from ICD-10-CM diagnosis codes
+d
+d Flags each CMS-HCC, applies the CMS hierarchies, and creates the number of
+d HCCs and a grouped count (0, 1, 2, 3, 4+). Works with wide or long diagnosis
+d data from Medicare claims, HCUP databases or EHR extracts; codes may be
+d written with or without dots. Mapping, hierarchy and label files are plain
+d CSV files and can be replaced (e.g., by the official CMS mapping).
+d
+d Author: Brook Martin
+d Support: https://github.com/BrookMartin/HCC/issues
+d
+d Distribution-Date: 20261201
+d
+f hcc.ado
+f hcc.sthlp
+f hcc_v28_map.csv
+f hcc_v28_hier.csv
+f hcc_v28_labels.csv
